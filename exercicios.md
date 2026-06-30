@@ -139,3 +139,69 @@ SSD/HD guarda:
 ## Exercicios De Revisao Do Modulo 1
 
 > Esta secao sera preenchida no final do Modulo 1 com exercicios misturando todas as aulas do modulo.
+
+
+---
+
+# Aula 2: Hardware, Software E Sistema Operacional
+
+## Exercicios Da Aula 2
+
+### 1. Conceitos Principais
+
+1. O que e hardware?
+2. O que e software?
+3. O que e sistema operacional?
+4. Por que o sistema operacional e considerado um tipo de software especial?
+
+### 2. Exemplos
+
+5. Cite 5 exemplos de hardware.
+6. Cite 5 exemplos de software.
+7. Cite 3 exemplos de sistemas operacionais.
+
+### 3. Diferencas
+
+8. Qual e a diferenca entre hardware e software?
+9. Qual e a diferenca entre software comum e sistema operacional?
+10. Explique com suas palavras por que um computador precisa de hardware e software.
+
+### 4. Sistema Operacional
+
+11. O sistema operacional faz a ponte entre quais tres partes?
+12. Cite 4 recursos que o sistema operacional gerencia.
+13. Explique o que acontece quando voce clica para abrir um programa.
+
+### 5. Driver E Firmware
+
+14. O que e um driver?
+15. Para que serve o driver da placa de video?
+16. O que pode acontecer se um driver estiver faltando ou com problema?
+17. O que e firmware?
+18. Cite 2 exemplos de firmware.
+
+### 6. Verdadeiro Ou Falso
+
+19. Responda V para verdadeiro e F para falso:
+
+```text
+( ) Hardware e a parte fisica do computador.
+( ) Software e tudo aquilo que voce consegue tocar.
+( ) Sistema operacional gerencia recursos do computador.
+( ) Driver ajuda o sistema operacional a conversar com o hardware.
+( ) Firmware e um tipo de software interno de um hardware.
+( ) Windows, Linux e macOS sao exemplos de hardware.
+```
+
+### 7. Resposta Com Suas Palavras
+
+20. Explique a relacao entre hardware, software e sistema operacional usando um exemplo do dia a dia.
+21. Escolha um programa que voce usa e identifique:
+
+```text
+Programa:
+Hardware usado:
+Software usado:
+Sistema operacional:
+Possiveis drivers envolvidos:
+```

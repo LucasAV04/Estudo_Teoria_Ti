@@ -54,3 +54,38 @@ Ou de forma mais completa:
 ```text
 Programa salvo -> Sistema operacional abre -> RAM carrega -> CPU executa -> Processo roda
 ```
+
+
+---
+
+### Aula 2: Hardware, Software E Sistema Operacional
+
+## Resumo Corrigido Para Anotar
+
+**Hardware** e a parte fisica do computador, como CPU, memoria RAM, SSD, teclado, mouse, monitor, placa de video e roteador.
+
+**Software** e a parte logica, formada por programas, aplicativos e sistemas que rodam no computador.
+
+O **sistema operacional** e um software especial que gerencia os recursos da maquina e faz a ponte entre usuario, programas e hardware.
+
+Exemplos de sistemas operacionais sao Windows, Linux, macOS, Android e iOS.
+
+Um **driver** e um software que permite que o sistema operacional controle um hardware especifico, como placa de video, impressora, teclado, audio ou rede.
+
+Um **firmware** e um software interno gravado dentro de um hardware, como BIOS/UEFI, firmware de roteador ou firmware de SSD.
+
+## Frase Principal Da Aula
+
+```text
+Hardware e a parte fisica, software e a parte logica, e o sistema operacional gerencia a comunicacao entre programas, usuario e hardware.
+```
+
+## Para Fixar
+
+```text
+Hardware = fisico
+Software = logico
+Sistema operacional = gerente
+Driver = ponte entre sistema e hardware
+Firmware = software interno do hardware
+```
